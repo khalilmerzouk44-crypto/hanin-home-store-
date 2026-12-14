@@ -1,525 +1,64 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102945">
+<meta name="description" content="حنين للأواني المنزلية - أناقة وجودة في كل بيت">
 <title>حنين للأواني المنزلية</title>
 <style>
-:root{
- --navy:#102945;
- --blue:#193d61;
- --gold:#c58a2c;
- --lightgold:#e6bb67;
- --cream:#fbf9f5;
- --white:#fff;
- --text:#25364b;
-}
+:root{--navy:#102945;--blue:#193d61;--gold:#c58a2c;--lightgold:#e6bb67;--cream:#fbf9f5;--white:#fff;--text:#25364b}
 *{box-sizing:border-box;margin:0;padding:0}
-body{
- font-family:Tahoma,Arial,sans-serif;
- background:var(--cream);
- color:var(--text);
-}
-a{text-decoration:none;color:inherit}
-button,input{font:inherit}
-img{display:block;max-width:100%}
-
-.topbar{
- background:var(--navy);
- color:white;
- padding:11px 4%;
- display:flex;
- justify-content:space-between;
- gap:12px;
- flex-wrap:wrap;
- font-size:13px;
- border-bottom:2px solid var(--gold);
-}
-header{
- background:white;
- min-height:95px;
- padding:12px 4%;
- display:flex;
- align-items:center;
- justify-content:space-between;
- gap:20px;
- position:relative;
-}
-.brand{
- display:flex;
- align-items:center;
- gap:9px;
- color:var(--navy);
-}
-.brand svg{width:68px;height:68px}
-.brand strong{font-size:30px;display:block}
-.brand small{
- display:block;
- color:var(--gold);
- font-weight:bold;
- margin-top:5px;
-}
-nav{
- display:flex;
- align-items:center;
- gap:25px;
- font-weight:bold;
-}
-nav a:hover{color:var(--gold)}
-.search{
- display:flex;
- border:1px solid #e2d6c4;
- border-radius:30px;
- overflow:hidden;
- background:white;
-}
-.search input{
- width:165px;
- padding:12px;
- border:0;
- outline:0;
-}
-.search button{
- background:var(--gold);
- color:white;
- border:0;
- padding:0 16px;
- cursor:pointer;
-}
-.hero{
- min-height:370px;
- display:flex;
- align-items:center;
- padding:45px 7%;
- background:
- linear-gradient(90deg,rgba(255,250,242,.97),rgba(255,250,242,.65),transparent),
- url("https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1800&q=90")
- center/cover;
- border-top:2px solid #ead5ae;
- border-bottom:4px solid var(--gold);
-}
-.hero-content{max-width:470px}
-.hero h1{
- font-size:clamp(30px,4vw,46px);
- color:var(--navy);
- line-height:1.5;
- margin-bottom:12px;
-}
-.hero h2{
- display:inline-block;
- color:white;
- background:linear-gradient(120deg,#b77b20,#e3b653);
- padding:9px 25px;
- border-radius:30px;
- font-size:23px;
- margin-bottom:18px;
-}
-.hero p{
- font-size:17px;
- line-height:2;
- margin-bottom:22px;
-}
-.btn{
- display:inline-block;
- background:linear-gradient(120deg,#bd8128,#e3b24d);
- color:white;
- border:0;
- padding:13px 28px;
- border-radius:30px;
- font-weight:bold;
- cursor:pointer;
- box-shadow:0 4px 12px #9d6c2830;
-}
-.btn:hover{background:var(--navy)}
-.services{
- background:var(--navy);
- color:white;
- display:grid;
- grid-template-columns:repeat(4,1fr);
- padding:17px 4%;
- gap:10px;
- border-bottom:3px solid var(--gold);
-}
-.service{
- text-align:center;
- border-left:1px solid #c99c4b;
- padding:8px;
- font-size:14px;
- line-height:1.7;
-}
-.service:last-child{border:0}
-.service b{
- display:block;
- color:var(--lightgold);
- font-size:17px;
-}
-.section{padding:35px 4%}
-.section-title{
- display:flex;
- justify-content:center;
- align-items:center;
- gap:18px;
- color:var(--navy);
- font-size:26px;
- margin-bottom:25px;
- text-align:center;
-}
-.section-title:before,.section-title:after{
- content:"";
- width:75px;
- height:2px;
- background:linear-gradient(90deg,transparent,var(--gold));
-}
-.section-title:after{
- background:linear-gradient(90deg,var(--gold),transparent);
-}
-.categories{
- display:grid;
- grid-template-columns:repeat(4,1fr);
- gap:17px;
-}
-.category{
- background:white;
- border:1px solid #e4c998;
- border-radius:13px;
- overflow:hidden;
- box-shadow:0 4px 12px #182f4812;
- cursor:pointer;
- transition:.25s;
-}
-.category:hover{
- transform:translateY(-5px);
- box-shadow:0 8px 20px #182f4820;
-}
-.category img{
- width:100%;
- height:145px;
- object-fit:cover;
-}
-.category h3{
- background:var(--navy);
- color:white;
- text-align:center;
- margin:0 13px 12px;
- padding:10px;
- border-radius:20px;
- font-size:15px;
-}
-.category.selected{
- outline:3px solid var(--gold);
-}
-.product-layout{
- display:grid;
- grid-template-columns:1fr 220px;
- gap:18px;
- align-items:stretch;
-}
-.products{
- display:grid;
- grid-template-columns:repeat(4,1fr);
- gap:12px;
-}
-.product{
- background:white;
- border:1px solid #e5d4b6;
- border-radius:12px;
- overflow:hidden;
- text-align:center;
- padding-bottom:12px;
- box-shadow:0 3px 12px #00000009;
-}
-.product img{
- width:100%;
- height:135px;
- object-fit:cover;
-}
-.product h3{
- color:var(--navy);
- font-size:14px;
- padding:12px 5px 9px;
-}
-.product button{
- background:var(--gold);
- color:white;
- border:0;
- border-radius:25px;
- padding:9px 15px;
- cursor:pointer;
- font-size:12px;
-}
-.product button:hover{background:var(--navy)}
-.promo{
- background:var(--navy);
- color:white;
- border:3px solid var(--gold);
- border-radius:23px;
- display:flex;
- flex-direction:column;
- align-items:center;
- justify-content:center;
- text-align:center;
- padding:20px 12px;
- gap:20px;
-}
-.promo h3{font-size:23px;line-height:1.7}
-.promo .gift{font-size:60px}
-.promo p{
- background:var(--gold);
- color:var(--navy);
- padding:12px;
- border-radius:10px;
- font-weight:bold;
-}
-.delivery{
- min-height:180px;
- background:
- linear-gradient(90deg,rgba(12,39,67,.96),rgba(12,39,67,.87)),
- url("https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=80")
- center/cover;
- color:white;
- border-top:4px solid var(--gold);
- border-bottom:4px solid var(--gold);
- display:flex;
- align-items:center;
- justify-content:space-around;
- gap:20px;
- padding:30px 5%;
-}
-.delivery h2{
- color:var(--lightgold);
- font-size:30px;
- margin-bottom:10px;
-}
-.delivery p{line-height:1.9}
-footer{
- background:var(--navy);
- color:white;
- padding:25px 5%;
- display:flex;
- justify-content:space-between;
- align-items:center;
- flex-wrap:wrap;
- gap:15px;
- text-align:center;
-}
-.footer-brand{color:var(--lightgold);font-size:19px;font-weight:bold}
-.social{display:flex;gap:15px;font-size:20px}
-.whatsapp{
- position:fixed;
- bottom:18px;
- left:18px;
- background:#17b95e;
- color:white;
- border-radius:35px;
- padding:13px 17px;
- font-weight:bold;
- z-index:10;
- box-shadow:0 4px 12px #0003;
-}
-.empty{
- display:none;
- text-align:center;
- padding:20px;
-}
-@media(max-width:850px){
- header{justify-content:center}
- nav{justify-content:center;flex-wrap:wrap}
- .product-layout{grid-template-columns:1fr}
- .promo{min-height:190px}
- .products{grid-template-columns:repeat(2,1fr)}
- .hero{background-position:65% center}
-}
-@media(max-width:550px){
- .topbar{justify-content:center}
- .brand strong{font-size:25px}
- .services{grid-template-columns:repeat(2,1fr)}
- .service:nth-child(2){border:0}
- .hero{min-height:370px;padding:30px 5%;
- background-position:65% center}
- .hero p{font-size:15px}
- .hero h2{font-size:19px}
- .categories{grid-template-columns:repeat(2,1fr);gap:10px}
- .category img{height:120px}
- .section{padding:28px 4%}
- .section-title{font-size:21px;gap:8px}
- .section-title:before,.section-title:after{width:30px}
- .products{grid-template-columns:repeat(2,1fr)}
- .product img{height:125px}
- .delivery{flex-direction:column;text-align:center}
- footer{justify-content:center;flex-direction:column}
-}
+body{font-family:Tahoma,Arial,sans-serif;background:var(--cream);color:var(--text)}
+a{text-decoration:none;color:inherit}button,input{font:inherit}img{display:block;max-width:100%}
+.topbar{background:var(--navy);color:#fff;padding:10px 4%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;border-bottom:2px solid var(--gold)}
+header{background:#fff;min-height:100px;padding:10px 4%;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;min-width:180px}.brand img{width:205px;height:88px;object-fit:contain;border-radius:8px}
+nav{display:flex;align-items:center;gap:22px;font-weight:bold}nav a:hover{color:var(--gold)}
+.search{display:flex;border:1px solid #e2d6c4;border-radius:30px;overflow:hidden;background:#fff}.search input{width:155px;padding:11px;border:0;outline:0}.search button{background:var(--gold);color:#fff;border:0;padding:0 15px;cursor:pointer}
+.hero{min-height:370px;display:flex;align-items:center;padding:42px 7%;background:linear-gradient(90deg,rgba(255,250,242,.97),rgba(255,250,242,.68),rgba(255,250,242,.08)),url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1800&q=90') center/cover;border-top:2px solid #ead5ae;border-bottom:4px solid var(--gold)}
+.hero-content{max-width:480px}.hero h1{font-size:clamp(30px,4vw,46px);color:var(--navy);line-height:1.5;margin-bottom:12px}.hero h2{display:inline-block;color:#fff;background:linear-gradient(120deg,#b77b20,#e3b653);padding:9px 24px;border-radius:30px;font-size:22px;margin-bottom:17px}.hero p{font-size:17px;line-height:2;margin-bottom:22px;color:#25364b}
+.btn{display:inline-block;background:linear-gradient(120deg,#bd8128,#e3b24d);color:#fff;border:0;padding:13px 27px;border-radius:30px;font-weight:bold;cursor:pointer;box-shadow:0 4px 12px #9d6c2830}.btn:hover{background:var(--navy)}
+.services{background:var(--navy);color:#fff;display:grid;grid-template-columns:repeat(4,1fr);padding:15px 4%;gap:10px;border-bottom:3px solid var(--gold)}.service{text-align:center;border-left:1px solid #c99c4b;padding:8px;font-size:14px;line-height:1.7}.service:last-child{border:0}.service b{display:block;color:var(--lightgold);font-size:16px}
+.section{padding:34px 4%}.section-title{display:flex;justify-content:center;align-items:center;gap:16px;color:var(--navy);font-size:25px;margin-bottom:24px;text-align:center}.section-title:before,.section-title:after{content:"";width:70px;height:2px;background:linear-gradient(90deg,transparent,var(--gold))}.section-title:after{background:linear-gradient(90deg,var(--gold),transparent)}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.category{background:#fff;border:1px solid #e4c998;border-radius:13px;overflow:hidden;box-shadow:0 4px 12px #182f4812;cursor:pointer;transition:.25s}.category:hover{transform:translateY(-4px)}.category.selected{outline:3px solid var(--gold)}.category img{width:100%;height:145px;object-fit:cover}.category h3{background:var(--navy);color:#fff;text-align:center;margin:0 12px 11px;padding:10px;border-radius:20px;font-size:15px}
+.product-layout{display:grid;grid-template-columns:1fr 215px;gap:17px;align-items:stretch}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.product{background:#fff;border:1px solid #e5d4b6;border-radius:12px;overflow:hidden;text-align:center;padding-bottom:13px;box-shadow:0 3px 12px #00000009}.product img{width:100%;height:135px;object-fit:cover}.product h3{color:var(--navy);font-size:14px;padding:12px 5px 9px}.product button{background:var(--gold);color:#fff;border:0;border-radius:25px;padding:9px 13px;cursor:pointer;font-size:12px}.product button:hover{background:var(--navy)}
+.promo{background:var(--navy);color:#fff;border:3px solid var(--gold);border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px 12px;gap:16px}.promo h3{font-size:22px;line-height:1.7}.promo .gift{font-size:55px}.promo p{background:var(--gold);color:var(--navy);padding:11px;border-radius:10px;font-weight:bold}
+.delivery{min-height:175px;background:linear-gradient(90deg,rgba(12,39,67,.96),rgba(12,39,67,.86)),url('https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=80') center/cover;color:#fff;border-top:4px solid var(--gold);border-bottom:4px solid var(--gold);display:flex;align-items:center;justify-content:space-around;gap:20px;padding:28px 5%}.delivery h2{color:var(--lightgold);font-size:29px;margin-bottom:10px}.delivery p{line-height:1.9}
+footer{background:var(--navy);color:#fff;padding:25px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;text-align:center}.footer-brand{color:var(--lightgold);font-size:19px;font-weight:bold}.whatsapp{position:fixed;bottom:18px;left:18px;background:#17b95e;color:#fff;border-radius:35px;padding:13px 17px;font-weight:bold;z-index:10;box-shadow:0 4px 12px #0003}.empty{display:none;text-align:center;padding:20px}
+@media(max-width:850px){header{justify-content:center}nav{justify-content:center;flex-wrap:wrap}.product-layout{grid-template-columns:1fr}.promo{min-height:170px}.products{grid-template-columns:repeat(2,1fr)}.hero{background-position:65% center}}
+@media(max-width:550px){.topbar{justify-content:center;text-align:center}.brand img{width:175px;height:76px}header{gap:12px}nav{gap:14px;font-size:13px}.search input{width:190px}.services{grid-template-columns:repeat(2,1fr)}.service:nth-child(2){border:0}.hero{min-height:360px;padding:28px 5%;background-position:65% center}.hero p{font-size:15px}.hero h2{font-size:18px}.categories{grid-template-columns:repeat(2,1fr);gap:10px}.category img{height:120px}.section{padding:27px 4%}.section-title{font-size:20px;gap:8px}.section-title:before,.section-title:after{width:28px}.product img{height:125px}.delivery{flex-direction:column;text-align:center}footer{justify-content:center;flex-direction:column}}
 </style>
 </head>
 <body>
-
-<div class="topbar">
- <span>📍 عين الدفلى - الجزائر</span>
- <span>🚚 التوصيل يتوفر قريباً</span>
- <span>☎ 0549 29 07 98</span>
-</div>
-
+<div class="topbar"><span>📍 عين الدفلى - الجزائر</span><span>🚚 التوصيل يتوفر قريباً</span><span>☎ 0549 29 07 98</span></div>
 <header>
- 
-<a href="#" class="brand">
-  <img src="/logo.png" alt="حنين للأواني المنزلية">
-</a>
-  <svg viewBox="0 0 100 100" fill="none">
-   <path d="M9 43L50 9L91 43" stroke="#C58A2C" stroke-width="6" stroke-linecap="round"/>
-   <path d="M18 40V90H82V40" stroke="#C58A2C" stroke-width="4"/>
-   <path d="M38 90V60Q50 45 62 60V90" stroke="#193D61" stroke-width="4"/>
-   <rect x="39" y="34" width="9" height="9" fill="#193D61"/>
-   <rect x="54" y="34" width="9" height="9" fill="#193D61"/>
-  </svg>
-  <span>
-   <strong>حنين</strong>
-   <small>للأواني المنزلية</small>
-  </span>
- </a>
-
- <nav>
-  <a href="#">الرئيسية</a>
-  <a href="#categories">الأقسام</a>
-  <a href="#products">منتجاتنا</a>
-  <a href="#contact">اتصل بنا</a>
- </nav>
-
- <div class="search">
-  <input id="search" placeholder="ابحث عن منتج...">
-  <button onclick="document.getElementById('search').focus()">⌕</button>
- </div>
+ <a href="#" class="brand" aria-label="حنين للأواني المنزلية"><img src="/logo.png" alt="شعار حنين للأواني المنزلية"></a>
+ <nav><a href="#home">الرئيسية</a><a href="#categories">الأقسام</a><a href="#products">منتجاتنا</a><a href="#contact">اتصل بنا</a></nav>
+ <div class="search"><input id="search" type="search" placeholder="ابحث عن منتج..."><button type="button" onclick="document.getElementById('search').focus()">⌕</button></div>
 </header>
-
-<section class="hero">
- <div class="hero-content">
-  <h1>حنين للأواني المنزلية</h1>
-  <h2>أناقة وجودة في كل بيت</h2>
-  <p>
-   اكتشفوا عالم الأناقة والجمال
-   مع تشكيلتنا المميزة من الأواني المنزلية.
-  </p>
-  <a href="#categories" class="btn">← تسوق الآن</a>
- </div>
-</section>
-
-<section class="services">
- <div class="service"><b>♧ دعم ومساعدة</b>على مدار الساعة</div>
- <div class="service"><b>✧ جودة عالية</b>تستحقها</div>
- <div class="service"><b>🚚 التوصيل</b>يتوفر قريباً</div>
- <div class="service"><b>♡ رضاكم</b>هدفنا</div>
-</section>
-
-<section class="section" id="categories">
- <h2 class="section-title">تسوق حسب الأقسام</h2>
- <div class="categories">
-  <article class="category" data-filter="kitchen" onclick="filter('kitchen',this)">
-   <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=600&q=85" alt="أدوات المطبخ">
-   <h3>أدوات المطبخ ›</h3>
-  </article>
-  <article class="category" data-filter="cookware" onclick="filter('cookware',this)">
-   <img src="https://images.unsplash.com/photo-1584990347449-a3f2a1f2f6e8?auto=format&fit=crop&w=600&q=85" alt="أواني الطبخ">
-   <h3>أواني الطبخ ›</h3>
-  </article>
-  <article class="category" data-filter="electric" onclick="filter('electric',this)">
-   <img src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=600&q=85" alt="الأجهزة المنزلية">
-   <h3>الأجهزة المنزلية ›</h3>
-  </article>
-  <article class="category" data-filter="storage" onclick="filter('storage',this)">
-   <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=85" alt="أدوات التخزين">
-   <h3>أدوات التخزين ›</h3>
-  </article>
- </div>
-</section>
-
-<section class="section" id="products">
- <h2 class="section-title">منتجات مميزة</h2>
- <div class="product-layout">
-  <div>
-   <div class="products" id="productList">
-    <article class="product" data-category="cookware">
-     <img src="https://images.unsplash.com/photo-1584990347449-a3f2a1f2f6e8?auto=format&fit=crop&w=500&q=85" alt="أواني الطبخ">
-     <h3>أواني طبخ فاخرة</h3>
-     <button onclick="order('أواني طبخ فاخرة')">استفسر عن المنتج</button>
-    </article>
-    <article class="product" data-category="cookware">
-     <img src="https://images.unsplash.com/photo-1590794056226-79ef3a8147e1?auto=format&fit=crop&w=500&q=85" alt="طقم أواني">
-     <h3>طقم أواني مميز</h3>
-     <button onclick="order('طقم أواني مميز')">استفسر عن المنتج</button>
-    </article>
-    <article class="product" data-category="electric">
-     <img src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=500&q=85" alt="أجهزة منزلية">
-     <h3>أجهزة منزلية</h3>
-     <button onclick="order('أجهزة منزلية')">استفسر عن المنتج</button>
-    </article>
-    <article class="product" data-category="kitchen">
-     <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=500&q=85" alt="أدوات المائدة">
-     <h3>طقم صحون فاخر</h3>
-     <button onclick="order('طقم صحون فاخر')">استفسر عن المنتج</button>
-    </article>
-   </div>
-   <p class="empty" id="empty">لا توجد منتجات مطابقة.</p>
-  </div>
-
-  <aside class="promo">
-   <h3>لأن بيتك يستحق الأفضل</h3>
-   <div class="gift">🎁</div>
-   <p>جودة وأناقة في كل تفصيلة</p>
-  </aside>
- </div>
-</section>
-
-<section class="delivery">
- <div>
-  <h2>التوصيل يتوفر قريباً</h2>
-  <p>تابعونا لمعرفة موعد انطلاق خدمة التوصيل.</p>
- </div>
- <a class="btn" href="#contact">تواصل معنا</a>
-</section>
-
-<footer id="contact">
- <div>
-  <div class="footer-brand">🏠 حنين للأواني المنزلية</div>
-  <p>أناقة وجودة في كل بيت</p>
- </div>
- <div>
-  <p>📍 عين الدفلى - الجزائر</p>
-  <p>☎ 0549 29 07 98</p>
- </div>
- <div>© 2026 جميع الحقوق محفوظة لحنين</div>
-</footer>
-
-<a class="whatsapp" href="https://wa.me/213549290798"
- target="_blank" rel="noopener">تواصل معنا عبر واتساب</a>
-
+<section class="hero" id="home"><div class="hero-content"><h1>حنين للأواني المنزلية</h1><h2>أناقة وجودة في كل بيت</h2><p>اكتشفوا عالم الأناقة والجمال مع تشكيلتنا المميزة من الأواني المنزلية.</p><a href="#categories" class="btn">← تسوق الآن</a></div></section>
+<section class="services"><div class="service"><b>♧ دعم ومساعدة</b>على مدار الساعة</div><div class="service"><b>✧ جودة عالية</b>تستحقونها</div><div class="service"><b>🚚 التوصيل</b>يتوفر قريباً</div><div class="service"><b>♡ رضاكم</b>هدفنا</div></section>
+<section class="section" id="categories"><h2 class="section-title">تسوق حسب الأقسام</h2><div class="categories">
+ <article class="category" data-filter="kitchen" onclick="filterProducts('kitchen',this)"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=600&q=85" alt="أدوات المطبخ"><h3>أدوات المطبخ ›</h3></article>
+ <article class="category" data-filter="cookware" onclick="filterProducts('cookware',this)"><img src="https://images.unsplash.com/photo-1584990347449-a3f2a1f2f6e8?auto=format&fit=crop&w=600&q=85" alt="أواني الطبخ"><h3>أواني الطبخ ›</h3></article>
+ <article class="category" data-filter="electric" onclick="filterProducts('electric',this)"><img src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=600&q=85" alt="الأجهزة المنزلية"><h3>الأجهزة المنزلية ›</h3></article>
+ <article class="category" data-filter="storage" onclick="filterProducts('storage',this)"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=85" alt="أدوات التخزين"><h3>أدوات التخزين ›</h3></article>
+ </div></section>
+<section class="section" id="products"><h2 class="section-title">منتجات مميزة</h2><div class="product-layout"><div><div class="products" id="productList">
+ <article class="product" data-category="cookware"><img src="https://images.unsplash.com/photo-1584990347449-a3f2a1f2f6e8?auto=format&fit=crop&w=500&q=85" alt="أواني طبخ"><h3>أواني طبخ فاخرة</h3><button onclick="order('أواني طبخ فاخرة')">استفسر عن المنتج</button></article>
+ <article class="product" data-category="cookware"><img src="https://images.unsplash.com/photo-1590794056226-79ef3a8147e1?auto=format&fit=crop&w=500&q=85" alt="طقم أواني"><h3>طقم أواني مميز</h3><button onclick="order('طقم أواني مميز')">استفسر عن المنتج</button></article>
+ <article class="product" data-category="electric"><img src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=500&q=85" alt="أجهزة منزلية"><h3>أجهزة منزلية</h3><button onclick="order('أجهزة منزلية')">استفسر عن المنتج</button></article>
+ <article class="product" data-category="kitchen"><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=500&q=85" alt="أدوات المائدة"><h3>طقم صحون فاخر</h3><button onclick="order('طقم صحون فاخر')">استفسر عن المنتج</button></article>
+ <article class="product" data-category="storage"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=500&q=85" alt="أدوات التخزين"><h3>أدوات التخزين</h3><button onclick="order('أدوات التخزين')">استفسر عن المنتج</button></article>
+ </div><p class="empty" id="empty">لا توجد منتجات مطابقة.</p></div><aside class="promo"><h3>لأن بيتك يستحق الأفضل</h3><div class="gift">🎁</div><p>جودة وأناقة في كل تفصيلة</p></aside></div></section>
+<section class="delivery"><div><h2>التوصيل يتوفر قريباً</h2><p>تابعونا لمعرفة موعد انطلاق خدمة التوصيل.</p></div><a class="btn" href="#contact">تواصل معنا</a></section>
+<footer id="contact"><div><div class="footer-brand">حنين للأواني المنزلية</div><p>أناقة وجودة في كل بيت</p></div><div><p>📍 عين الدفلى - الجزائر</p><p>☎ 0549 29 07 98</p></div><div>© 2026 جميع الحقوق محفوظة لحنين</div></footer>
+<a class="whatsapp" href="https://wa.me/213549290798" target="_blank" rel="noopener">تواصل معنا عبر واتساب</a>
 <script>
-function order(name){
- const message="السلام عليكم، أريد الاستفسار عن "+name;
- window.open("https://wa.me/213549290798?text="+encodeURIComponent(message),"_blank");
-}
-
-function filter(category,element){
- document.querySelectorAll(".category").forEach(x=>x.classList.remove("selected"));
- element.classList.add("selected");
- document.querySelectorAll(".product").forEach(item=>{
-  item.style.display=item.dataset.category===category?"":"none";
- });
- document.getElementById("empty").style.display="none";
- document.getElementById("products").scrollIntoView({behavior:"smooth"});
-}
-
-document.getElementById("search").addEventListener("input",function(){
- const q=this.value.trim().toLowerCase();
- let count=0;
- document.querySelectorAll(".product").forEach(item=>{
-  const match=item.querySelector("h3").textContent.toLowerCase().includes(q);
-  item.style.display=match?"":"none";
-  if(match)count++;
- });
- document.querySelectorAll(".category").forEach(x=>x.classList.remove("selected"));
- document.getElementById("empty").style.display=count?"none":"block";
-});
+function order(name){const message='السلام عليكم، أريد الاستفسار عن '+name;window.open('https://wa.me/213549290798?text='+encodeURIComponent(message),'_blank')}
+function filterProducts(category,element){document.querySelectorAll('.category').forEach(x=>x.classList.remove('selected'));element.classList.add('selected');let count=0;document.querySelectorAll('.product').forEach(item=>{const show=item.dataset.category===category;item.style.display=show?'':'none';if(show)count++});document.getElementById('empty').style.display=count?'none':'block';document.getElementById('products').scrollIntoView({behavior:'smooth'})}
+document.getElementById('search').addEventListener('input',function(){const q=this.value.trim().toLowerCase();let count=0;document.querySelectorAll('.product').forEach(item=>{const show=item.querySelector('h3').textContent.toLowerCase().includes(q);item.style.display=show?'':'none';if(show)count++});document.querySelectorAll('.category').forEach(x=>x.classList.remove('selected'));document.getElementById('empty').style.display=count?'none':'block'});
 </script>
-
 </body>
 </html>
