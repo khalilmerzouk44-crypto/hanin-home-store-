@@ -1,116 +1,116 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>حنين للأواني المنزلية</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123b68">
+<meta name="description" content="حنين للأواني المنزلية - اختيارات أنيقة لمنزلك، والتوصيل داخل ولاية عين الدفلى.">
+<title>حنين للأواني المنزلية | تسوق الآن</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f7f9fc;color:#17324d}
-header{background:#12385a;color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:25px;font-weight:bold;color:#e6c477}
-header span{font-size:13px;color:#fff}
-.hero{padding:65px 20px;text-align:center;background:linear-gradient(135deg,#12385a,#27618a);color:white}
-.hero h1{font-size:34px;margin:0 0 15px}
-.hero p{font-size:17px;line-height:1.8}
-.gold{color:#e6c477}
-.section{padding:35px 6%}
-.section h2{text-align:center;color:#12385a;margin-bottom:25px}
-.categories{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-.categories button{border:1px solid #d5b66c;background:white;color:#12385a;padding:11px 22px;border-radius:25px;cursor:pointer}
-.categories button:hover{background:#12385a;color:white}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
-.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 4px 15px #00000012;text-align:center;padding-bottom:18px}
-.photo{height:165px;background:linear-gradient(135deg,#e5edf4,#f8f5ed);display:flex;align-items:center;justify-content:center;font-size:55px}
-.card h3{color:#173b5b}
-.price{color:#b18a35;font-weight:bold}
-.card button,.contact{background:#12385a;color:white;border:0;padding:12px 20px;border-radius:7px;cursor:pointer;text-decoration:none;display:inline-block}
-.card button:hover,.contact:hover{background:#b18a35}
-.about{text-align:center;background:#edf2f7;line-height:2}
-footer{text-align:center;background:#12385a;color:white;padding:25px;line-height:2}
+:root{--navy:#123b68;--blue:#245d8d;--pale:#edf3f8;--gold:#c6a15b;--ink:#1d2d3d;--muted:#718092;--line:#e5ebf1;--bg:#f8fafc;--white:#fff;--shadow:0 14px 40px rgba(18,59,104,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.7}a{text-decoration:none;color:inherit}button,input{font:inherit}.container{width:min(1160px,92%);margin:auto}
+.announcement{background:var(--navy);color:#fff;text-align:center;padding:8px 12px;font-size:12px;letter-spacing:.1px}
+header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;min-width:max-content}.brand-mark{width:46px;height:46px;border:1.5px solid var(--gold);border-radius:14px;display:grid;place-items:center;color:var(--navy);font-size:25px;font-weight:bold;background:linear-gradient(145deg,#fff,#f3f6f9);box-shadow:0 4px 12px #123b6810}
+.brand strong{display:block;color:var(--navy);font-size:17px;line-height:1.35}.brand small{display:block;color:var(--gold);font-size:10px;letter-spacing:1px}
+.nav-links{display:flex;align-items:center;gap:22px;color:#536477;font-size:13px}.nav-links a:hover{color:var(--gold)}
+.nav-actions{display:flex;gap:9px;align-items:center}.btn{border:0;border-radius:10px;padding:11px 16px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:bold;cursor:pointer;transition:.2s}
+.btn-blue{background:var(--navy);color:#fff}.btn-blue:hover{background:var(--blue);transform:translateY(-1px)}.btn-gold{background:var(--gold);color:#172b40}.btn-outline{border:1px solid #c9d5df;background:#fff;color:var(--navy)}
+.cart-button{background:var(--pale);color:var(--navy);border:1px solid #e0e8ef;border-radius:10px;padding:10px 13px;cursor:pointer;font-weight:bold}.cart-count{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:20px;background:var(--gold);color:#fff;font-size:11px;margin-right:4px}
+.hero{background:radial-gradient(circle at 78% 40%,#ffffff 0,#f3f7fb 34%,transparent 35%),linear-gradient(115deg,#edf3f8,#fff 60%,#f8f5ed);overflow:hidden}
+.hero-inner{min-height:435px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:35px;padding:52px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#a88443;font-size:13px;font-weight:bold}.eyebrow:before{content:"";width:25px;height:2px;background:var(--gold)}
+.hero h1{font-size:clamp(34px,4.5vw,55px);line-height:1.25;color:var(--navy);margin:14px 0}.hero h1 span{color:var(--gold)}
+.hero p{color:#637386;max-width:530px;margin:0 0 24px;font-size:15px}.hero-buttons{display:flex;gap:11px;flex-wrap:wrap}
+.hero-visual{min-height:300px;position:relative;display:grid;place-items:center}
+.hero-panel{width:min(390px,90%);height:300px;border-radius:28px;background:linear-gradient(145deg,#dfe9f2,#fff 58%,#f4ecdc);border:1px solid #fff;box-shadow:var(--shadow);display:grid;place-items:center;position:relative;overflow:hidden}
+.hero-panel:before,.hero-panel:after{content:"";position:absolute;border:1px solid #c6a15b66;border-radius:50%;width:260px;height:260px}
+.hero-panel:after{width:210px;height:210px}
+.hero-emblem{position:relative;z-index:1;width:145px;height:145px;border-radius:50%;background:#fff;box-shadow:0 10px 35px #123b681b;display:grid;place-items:center;color:var(--navy);font-size:78px;text-shadow:3px 3px 0 #e8d8b7}
+.hero-tag{position:absolute;bottom:13px;right:50%;transform:translateX(50%);background:#fff;border:1px solid var(--line);border-radius:30px;padding:8px 18px;color:var(--navy);font-size:12px;font-weight:bold;box-shadow:var(--shadow);white-space:nowrap}
+.trust{border-bottom:1px solid var(--line);background:#fff}.trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:19px 0}.trust-item{display:flex;justify-content:center;align-items:center;gap:9px;color:#586a7d;font-size:13px}.trust-icon{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#f5f0e5;color:#a88443;font-size:16px}
+section.content-section{padding:64px 0}.section-head{text-align:center;margin-bottom:27px}.section-head small{color:#a88443;font-weight:bold}.section-head h2{color:var(--navy);font-size:29px;margin:5px 0}.section-head p{color:var(--muted);margin:0;font-size:13px}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.category{border:1px solid var(--line);background:linear-gradient(145deg,#fff,#f7f9fb);border-radius:15px;padding:20px 12px;text-align:center;transition:.2s;cursor:pointer}.category:hover,.category.active{border-color:#d5bd8b;box-shadow:var(--shadow);transform:translateY(-3px)}.category-icon{font-size:30px;margin-bottom:6px}.category strong{display:block;color:var(--navy);font-size:14px}.category span{color:var(--muted);font-size:11px}
+.products-section{background:var(--bg)}.product-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:#fff;color:#536477;border-radius:22px;padding:8px 14px;font-size:12px;cursor:pointer}.filter.active,.filter:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.search{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 13px;min-width:220px;color:var(--ink);outline:none}.search:focus{border-color:var(--gold)}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.product{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s;box-shadow:0 4px 15px #123b6808}.product:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.product-art{height:190px;background:linear-gradient(145deg,#eaf0f5,#fbf8f1);display:grid;place-items:center;position:relative;overflow:hidden}.product-art:before{content:"";position:absolute;width:145px;height:145px;border:1px solid #c6a15b66;border-radius:50%}.product-symbol{position:relative;font-size:65px;filter:drop-shadow(0 8px 7px #193c5818)}.product-label{position:absolute;top:12px;right:12px;background:#ffffffd9;border:1px solid #fff;border-radius:20px;padding:4px 9px;font-size:10px;color:var(--navy)}
+.product-info{padding:15px}.product-info h3{color:var(--navy);font-size:15px;margin:0 0 5px}.product-info p{color:var(--muted);font-size:12px;margin:0 0 13px;min-height:38px}.product-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px}.price-note{font-size:11px;color:#a88443;font-weight:bold}.add-button{background:var(--pale);border:0;color:var(--navy);padding:9px 12px;border-radius:8px;font-size:11px;font-weight:bold;cursor:pointer}.add-button:hover{background:var(--navy);color:#fff}
+.no-results{display:none;text-align:center;color:var(--muted);padding:25px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-visual{min-height:240px;border-radius:20px;background:linear-gradient(140deg,var(--navy),#2b638f);color:#fff;padding:34px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}.about-visual:after{content:"ح";position:absolute;left:22px;bottom:-65px;font-size:220px;color:#ffffff10;font-weight:bold}.about-visual h3{font-size:25px;margin:0 0 8px;position:relative;z-index:1}.about-visual p{color:#e0eaf2;margin:0;max-width:390px;position:relative;z-index:1}.about-copy h2{color:var(--navy);font-size:28px;margin:8px 0}.about-copy p{color:var(--muted);font-size:14px}
+.contact-section{background:#f5f8fb}.contact-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px 28px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.contact-box h2{color:var(--navy);margin:0 0 4px;font-size:22px}.contact-box p{color:var(--muted);margin:0;font-size:13px}
+footer{background:#0d2e50;color:#dce6ef;padding:27px 0}.footer-row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px}.footer-row strong{color:#fff}.footer-muted{color:#aebfd0}
+.wa-float{position:fixed;bottom:18px;left:18px;z-index:15;background:#168b55;color:#fff;border-radius:30px;padding:11px 16px;font-size:13px;font-weight:bold;box-shadow:0 8px 22px #0003}
+#cartOverlay{position:fixed;inset:0;background:#07172788;z-index:40;display:none;justify-content:flex-start}#cartOverlay.open{display:flex}.cart-drawer{background:#fff;width:min(420px,94vw);height:100%;padding:22px;overflow:auto}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px}.drawer-head h3{color:var(--navy);margin:0}.close{border:0;background:var(--pale);border-radius:8px;padding:7px 10px;cursor:pointer}.cart-line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.cart-line button{border:0;background:#fff1f1;color:#b33;border-radius:7px;padding:5px 8px;cursor:pointer}.empty{color:var(--muted);text-align:center;padding:28px 0}.checkout{width:100%;margin-top:15px}.small-note{font-size:11px;color:var(--muted);margin-top:10px}
+@media(max-width:850px){.nav-links{display:none}.hero-inner{grid-template-columns:1fr;text-align:center;padding:38px 0}.hero p{margin-inline:auto}.hero-buttons{justify-content:center}.hero-visual{min-height:280px}.trust-row{grid-template-columns:1fr}.categories{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.product-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.nav{height:67px}.brand strong{font-size:14px}.brand small{font-size:9px}.brand-mark{width:40px;height:40px}.cart-button{padding:9px}.nav-actions .btn{display:none}.hero h1{font-size:35px}.hero-panel{height:245px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.product-art{height:140px}.product-symbol{font-size:50px}.product-info{padding:11px}.product-info h3{font-size:13px}.product-info p{font-size:11px;min-height:50px}.product-bottom{align-items:stretch;flex-direction:column}.add-button{width:100%}.search{width:100%}.product-tools{align-items:stretch}.contact-box{text-align:center;justify-content:center}}
 </style>
 </head>
 <body>
-
-<header>
-<div class="logo">✦ حنين ✦</div>
-<span>للأواني المنزلية</span>
-</header>
-
-<section class="hero">
-<h1>مرحباً بكم في <span class="gold">حنين</span></h1>
-<p>أناقة منزلك تبدأ من اختيارك<br>
-اكتشفوا تشكيلتنا المميزة من الأواني المنزلية</p>
-<a href="#products" class="contact">اكتشف منتجاتنا</a>
-</section>
-
-<section class="section">
-<h2>أقسام متجرنا</h2>
+<div class="announcement">التوصيل متوفر داخل ولاية عين الدفلى فقط <span>·</span> الدفع عند الاستلام</div>
+<header><div class="container nav">
+<a class="brand" href="#home"><span class="brand-mark">ح</span><span><strong>حنين للأواني المنزلية</strong><small>HOMEWARE & MORE</small></span></a>
+<nav class="nav-links"><a href="#home">الرئيسية</a><a href="#categories">الأقسام</a><a href="#products">المنتجات</a><a href="#about">من نحن</a><a href="#contact">اتصل بنا</a></nav>
+<div class="nav-actions"><button class="cart-button" onclick="toggleCart()">🛒 السلة <span class="cart-count" id="cartCount">0</span></button><a class="btn btn-blue" href="#products">تسوق الآن</a></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container hero-inner">
+<div><span class="eyebrow">اختيارات أنيقة لكل بيت</span><h1>أناقة منزلك<br><span>تبدأ من حنين</span></h1><p>اكتشفوا تشكيلة حنين من الأواني المنزلية ومستلزمات البيت. اختاروا منتجاتكم بسهولة، واجمعوها في السلة، ثم أرسلوا طلبكم مباشرة عبر واتساب.</p><div class="hero-buttons"><a class="btn btn-blue" href="#products">اكتشف المنتجات ←</a><a class="btn btn-outline" href="https://wa.me/213549290798" target="_blank" rel="noopener">تواصل معنا</a></div></div>
+<div class="hero-visual"><div class="hero-panel"><div class="hero-emblem">ح</div></div><div class="hero-tag">الجودة · الذوق · الثقة</div></div>
+</div></section>
+<div class="trust"><div class="container trust-row"><div class="trust-item"><span class="trust-icon">✦</span>اختيارات أنيقة للمنزل</div><div class="trust-item"><span class="trust-icon">🚚</span>توصيل داخل عين الدفلى</div><div class="trust-item"><span class="trust-icon">✓</span>طلب سهل عبر واتساب</div></div></div>
+<section class="content-section" id="categories"><div class="container"><div class="section-head"><small>تسوقوا بسهولة</small><h2>أقسام المتجر</h2><p>اختاروا القسم المناسب لاكتشاف المنتجات.</p></div>
 <div class="categories">
-<button onclick="filter('all')">الكل</button>
-<button onclick="filter('kitchen')">أواني المطبخ</button>
-<button onclick="filter('table')">أواني المائدة</button>
-<button onclick="filter('home')">مستلزمات المنزل</button>
-</div>
-</section>
-
-<section class="section" id="products">
-<h2>منتجاتنا</h2>
-<div class="products" id="productList">
-
-<div class="card" data-category="kitchen">
-<div class="photo">🍳</div>
-<h3>أواني الطبخ</h3>
-<p>تشكيلة مميزة للمطبخ</p>
-<p class="price">السعر عند الطلب</p>
-<button onclick="order('أواني الطبخ')">اطلب عبر واتساب</button>
-</div>
-
-<div class="card" data-category="table">
-<div class="photo">🍽️</div>
-<h3>أطقم المائدة</h3>
-<p>أناقة وجمال على مائدتك</p>
-<p class="price">السعر عند الطلب</p>
-<button onclick="order('أطقم المائدة')">اطلب عبر واتساب</button>
-</div>
-
-<div class="card" data-category="home">
-<div class="photo">🏺</div>
-<h3>مستلزمات المنزل</h3>
-<p>كل ما يحتاجه منزلك</p>
-<p class="price">السعر عند الطلب</p>
-<button onclick="order('مستلزمات المنزل')">اطلب عبر واتساب</button>
-</div>
-
-</div>
-</section>
-
-<section class="section about">
-<h2>عن متجر حنين</h2>
-<p>نسعى لتوفير أجمل الأواني المنزلية بجودة مميزة وأسعار مناسبة.</p>
-<p><strong>التوصيل متوفر داخل ولاية عين الدفلى فقط.</strong></p>
-</section>
-
-<footer>
-<h3>حنين للأواني المنزلية</h3>
-<p>أناقة منزلك هي اهتمامنا</p>
-<p>عين الدفلى - الجزائر</p>
-<p>للطلب والاستفسار: 0549290798</p>
-<p>© جميع الحقوق محفوظة 2026</p>
-</footer>
-
+<button class="category active" onclick="selectCategory('all',this)"><div class="category-icon">✧</div><strong>كل المنتجات</strong><span>تصفح التشكيلة كاملة</span></button>
+<button class="category" onclick="selectCategory('hospitality',this)"><div class="category-icon">☕</div><strong>القهوة والضيافة</strong><span>ترامس وأباريق</span></button>
+<button class="category" onclick="selectCategory('kitchen',this)"><div class="category-icon">🍽️</div><strong>أدوات المطبخ</strong><span>مستلزمات يومية</span></button>
+<button class="category" onclick="selectCategory('decor',this)"><div class="category-icon">🌿</div><strong>ديكور المنزل</strong><span>لمسات جمالية</span></button>
+</div></div></section>
+<section class="content-section products-section" id="products"><div class="container">
+<div class="section-head"><small>مختارات حنين</small><h2>منتجاتنا</h2><p>أضيفوا المنتجات إلى السلة وأرسلوا طلبكم عبر واتساب لمعرفة الأسعار والتأكيد.</p></div>
+<div class="product-tools"><div class="filters"><button class="filter active" onclick="selectFilter('all',this)">الكل</button><button class="filter" onclick="selectFilter('hospitality',this)">الضيافة</button><button class="filter" onclick="selectFilter('kitchen',this)">المطبخ</button><button class="filter" onclick="selectFilter('decor',this)">الديكور</button></div><input class="search" id="search" type="search" placeholder="ابحث عن منتج..." oninput="renderProducts()"></div>
+<div class="product-grid" id="productGrid"></div><div class="no-results" id="noResults">لا توجد منتجات مطابقة لبحثك.</div>
+</div></section>
+<section class="content-section" id="about"><div class="container about-grid"><div class="about-visual"><h3>حنين للأواني المنزلية</h3><p>اختيارات تجمع بين العملية والجمال، لتضيف إلى منزلك لمسة من الراحة والأناقة.</p></div><div class="about-copy"><span class="eyebrow">قصتنا</span><h2>لأن تفاصيل البيت تصنع الفرق</h2><p>نؤمن أن الأواني المنزلية ليست مجرد أدوات، بل تفاصيل يومية تصنع الراحة وتضيف لمسة جميلة إلى كل بيت. نحرص على توفير تشكيلة متنوعة وتجربة طلب سهلة وواضحة.</p><a class="btn btn-outline" href="#contact">تواصلوا معنا</a></div></div></section>
+<section class="content-section contact-section" id="contact"><div class="container"><div class="contact-box"><div><h2>هل تبحثون عن منتج معين؟</h2><p>راسلونا لمعرفة السعر والتوفر وتأكيد الطلب. التوصيل داخل ولاية عين الدفلى فقط.</p></div><a class="btn btn-blue" href="https://wa.me/213549290798" target="_blank" rel="noopener">اطلب عبر واتساب</a></div></div></section>
+</main>
+<footer><div class="container footer-row"><div><strong>حنين للأواني المنزلية</strong><div class="footer-muted">أناقة منزلك تبدأ من حنين.</div></div><div>للطلب والاستفسار: <a dir="ltr" href="tel:+213549290798">0549 29 07 98</a></div><div class="footer-muted">© <span id="year"></span> جميع الحقوق محفوظة</div></div></footer>
+<a class="wa-float" href="https://wa.me/213549290798" target="_blank" rel="noopener">واتساب ✆</a>
+<div id="cartOverlay" onclick="if(event.target===this)toggleCart()"><aside class="cart-drawer"><div class="drawer-head"><h3>سلة التسوق</h3><button class="close" onclick="toggleCart()">إغلاق ✕</button></div><div id="cartItems"><div class="empty">السلة فارغة حالياً.</div></div><button class="btn btn-blue checkout" onclick="checkout()">إرسال الطلب عبر واتساب</button><div class="small-note">الأسعار عند الطلب. سيتم تأكيد السعر والتوفر وتفاصيل التوصيل عبر واتساب. التوصيل داخل ولاية عين الدفلى فقط.</div></aside></div>
 <script>
-function order(product){
-const phone="213549290798";
-const message="السلام عليكم، أريد طلب: "+product+" من متجر حنين للأواني المنزلية.";
-window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
+const waNumber='213549290798';
+const products=[
+{name:'ترمس أبيض بلمسات ذهبية',desc:'ترمس أنيق بتصميم مخدد وغطاء وصبّابة بلون ذهبي.',cat:'hospitality',symbol:'☕',tag:'الضيافة'},
+{name:'ترمس وردي مزخرف',desc:'ترمس بلون وردي هادئ مع تفاصيل ذهبية.',cat:'hospitality',symbol:'☕',tag:'الضيافة'},
+{name:'ترمس أبيض بزخارف ذهبية',desc:'تصميم أنيق بلمسات زخرفية ومقبض ذهبي.',cat:'hospitality',symbol:'☕',tag:'الضيافة'},
+{name:'ترمس ستانلس ستيل',desc:'ترمس بلمسة فضية وذهبية لحفظ المشروبات.',cat:'hospitality',symbol:'♨',tag:'الضيافة'},
+{name:'طقم أباريق أبيض وذهبي',desc:'أباريق تقديم بتصميم أبيض ولمسات ذهبية.',cat:'hospitality',symbol:'🫖',tag:'الضيافة'},
+{name:'إبريق زجاجي بغطاء خشبي',desc:'إبريق شفاف مخدد بغطاء ومقبض بتأثير الخشب.',cat:'kitchen',symbol:'🫖',tag:'المطبخ'},
+{name:'ترمس أبيض بنقوش هندسية',desc:'ترمس أبيض بنقوش هندسية وتفاصيل ذهبية.',cat:'hospitality',symbol:'☕',tag:'الضيافة'},
+{name:'ترمس رخامي أبيض وذهبي',desc:'تصميم رخامي أنيق مع مقبض ذهبي.',cat:'hospitality',symbol:'☕',tag:'الضيافة'},
+{name:'ترمس أبيض بتصميم مضلع',desc:'ترمس أبيض بغطاء وقاعدة بتفاصيل ذهبية.',cat:'hospitality',symbol:'☕',tag:'الضيافة'},
+{name:'إبريق زجاجي بغطاء فضي',desc:'إبريق شفاف بغطاء فضي مزخرف.',cat:'kitchen',symbol:'🫖',tag:'المطبخ'},
+{name:'نباتات خضراء صناعية متدلية',desc:'تعليقة نباتية خضراء بوريقات كثيفة لتزيين المنزل.',cat:'decor',symbol:'🌿',tag:'الديكور'},
+{name:'نباتات زينة ذهبية بأصص بيضاء',desc:'تنسيق ديكوري بأغصان ذهبية داخل أصص بيضاء.',cat:'decor',symbol:'🪴',tag:'الديكور'},
+{name:'أصص زهور ديكورية ملونة',desc:'مجموعة أصص بزهور ملونة لتزيين الطاولات والرفوف.',cat:'decor',symbol:'🌷',tag:'الديكور'}
+];
+let cart=[];let activeFilter='all';
+function renderProducts(){
+ const q=document.getElementById('search').value.trim().toLowerCase();
+ const list=products.filter(p=>(activeFilter==='all'||p.cat===activeFilter)&&(!q||(p.name+' '+p.desc).toLowerCase().includes(q)));
+ document.getElementById('productGrid').innerHTML=list.map((p)=>`<article class="product"><div class="product-art"><span class="product-label">${p.tag}</span><span class="product-symbol">${p.symbol}</span></div><div class="product-info"><h3>${p.name}</h3><p>${p.desc}</p><div class="product-bottom"><span class="price-note">السعر عند الطلب</span><button class="add-button" onclick="addItem('${p.name.replace(/'/g,"\\'")}')">أضف إلى السلة +</button></div></div></article>`).join('');
+ document.getElementById('noResults').style.display=list.length?'none':'block';
 }
-function filter(category){
-document.querySelectorAll(".card").forEach(card=>{
-card.style.display=(category==="all"||card.dataset.category===category)?"block":"none";
-});
-}
+function selectFilter(cat,btn){activeFilter=cat;document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));btn.classList.add('active');renderProducts()}
+function selectCategory(cat,btn){document.querySelectorAll('.category').forEach(x=>x.classList.remove('active'));btn.classList.add('active');activeFilter=cat;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x.textContent.trim()===(cat==='all'?'الكل':cat==='hospitality'?'الضيافة':cat==='kitchen'?'المطبخ':'الديكور')));renderProducts();document.getElementById('products').scrollIntoView({behavior:'smooth'})}
+function addItem(name){const found=cart.find(x=>x.name===name);if(found)found.qty++;else cart.push({name,qty:1});updateCart();document.getElementById('cartOverlay').classList.add('open')}
+function removeItem(i){cart.splice(i,1);updateCart()}
+function updateCart(){document.getElementById('cartCount').textContent=cart.reduce((n,x)=>n+x.qty,0);document.getElementById('cartItems').innerHTML=cart.length?cart.map((x,i)=>`<div class="cart-line"><span>${x.name} × ${x.qty}</span><button onclick="removeItem(${i})">حذف</button></div>`).join(''):'<div class="empty">السلة فارغة حالياً.</div>'}
+function toggleCart(){document.getElementById('cartOverlay').classList.toggle('open')}
+function checkout(){if(!cart.length){alert('أضف منتجاً إلى السلة أولاً.');return}const msg='السلام عليكم، أريد طلب المنتجات التالية من متجر حنين:%0A'+cart.map((x,i)=>(i+1)+'. '+encodeURIComponent(x.name)+' × '+x.qty).join('%0A')+'%0Aأرجو تأكيد الأسعار والتوصيل داخل ولاية عين الدفلى.';window.open('https://wa.me/'+waNumber+'?text='+msg,'_blank')}
+document.getElementById('year').textContent=new Date().getFullYear();renderProducts();
 </script>
 </body>
 </html>
