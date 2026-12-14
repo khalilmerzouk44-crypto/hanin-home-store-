@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حنين للأواني المنزلية</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f7f9fc;color:#17324d}
+header{background:#12385a;color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:bold;color:#e6c477}
+header span{font-size:13px;color:#fff}
+.hero{padding:65px 20px;text-align:center;background:linear-gradient(135deg,#12385a,#27618a);color:white}
+.hero h1{font-size:34px;margin:0 0 15px}
+.hero p{font-size:17px;line-height:1.8}
+.gold{color:#e6c477}
+.section{padding:35px 6%}
+.section h2{text-align:center;color:#12385a;margin-bottom:25px}
+.categories{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.categories button{border:1px solid #d5b66c;background:white;color:#12385a;padding:11px 22px;border-radius:25px;cursor:pointer}
+.categories button:hover{background:#12385a;color:white}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 4px 15px #00000012;text-align:center;padding-bottom:18px}
+.photo{height:165px;background:linear-gradient(135deg,#e5edf4,#f8f5ed);display:flex;align-items:center;justify-content:center;font-size:55px}
+.card h3{color:#173b5b}
+.price{color:#b18a35;font-weight:bold}
+.card button,.contact{background:#12385a;color:white;border:0;padding:12px 20px;border-radius:7px;cursor:pointer;text-decoration:none;display:inline-block}
+.card button:hover,.contact:hover{background:#b18a35}
+.about{text-align:center;background:#edf2f7;line-height:2}
+footer{text-align:center;background:#12385a;color:white;padding:25px;line-height:2}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">✦ حنين ✦</div>
+<span>للأواني المنزلية</span>
+</header>
+
+<section class="hero">
+<h1>مرحباً بكم في <span class="gold">حنين</span></h1>
+<p>أناقة منزلك تبدأ من اختيارك<br>
+اكتشفوا تشكيلتنا المميزة من الأواني المنزلية</p>
+<a href="#products" class="contact">اكتشف منتجاتنا</a>
+</section>
+
+<section class="section">
+<h2>أقسام متجرنا</h2>
+<div class="categories">
+<button onclick="filter('all')">الكل</button>
+<button onclick="filter('kitchen')">أواني المطبخ</button>
+<button onclick="filter('table')">أواني المائدة</button>
+<button onclick="filter('home')">مستلزمات المنزل</button>
+</div>
+</section>
+
+<section class="section" id="products">
+<h2>منتجاتنا</h2>
+<div class="products" id="productList">
+
+<div class="card" data-category="kitchen">
+<div class="photo">🍳</div>
+<h3>أواني الطبخ</h3>
+<p>تشكيلة مميزة للمطبخ</p>
+<p class="price">السعر عند الطلب</p>
+<button onclick="order('أواني الطبخ')">اطلب عبر واتساب</button>
+</div>
+
+<div class="card" data-category="table">
+<div class="photo">🍽️</div>
+<h3>أطقم المائدة</h3>
+<p>أناقة وجمال على مائدتك</p>
+<p class="price">السعر عند الطلب</p>
+<button onclick="order('أطقم المائدة')">اطلب عبر واتساب</button>
+</div>
+
+<div class="card" data-category="home">
+<div class="photo">🏺</div>
+<h3>مستلزمات المنزل</h3>
+<p>كل ما يحتاجه منزلك</p>
+<p class="price">السعر عند الطلب</p>
+<button onclick="order('مستلزمات المنزل')">اطلب عبر واتساب</button>
+</div>
+
+</div>
+</section>
+
+<section class="section about">
+<h2>عن متجر حنين</h2>
+<p>نسعى لتوفير أجمل الأواني المنزلية بجودة مميزة وأسعار مناسبة.</p>
+<p><strong>التوصيل متوفر داخل ولاية عين الدفلى فقط.</strong></p>
+</section>
+
+<footer>
+<h3>حنين للأواني المنزلية</h3>
+<p>أناقة منزلك هي اهتمامنا</p>
+<p>عين الدفلى - الجزائر</p>
+<p>للطلب والاستفسار: 0549290798</p>
+<p>© جميع الحقوق محفوظة 2026</p>
+</footer>
+
+<script>
+function order(product){
+const phone="213549290798";
+const message="السلام عليكم، أريد طلب: "+product+" من متجر حنين للأواني المنزلية.";
+window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
+}
+function filter(category){
+document.querySelectorAll(".card").forEach(card=>{
+card.style.display=(category==="all"||card.dataset.category===category)?"block":"none";
+});
+}
+</script>
+</body>
+</html>
