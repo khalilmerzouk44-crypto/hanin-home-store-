@@ -40,11 +40,11 @@ const grid=document.getElementById('categoryGrid');
 categories.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.className='category'+(i===0?' active':'');b.style.backgroundImage=`url('images/category-${String(i+1).padStart(2,'0')}.webp')`;b.setAttribute('aria-label',c[0]);b.innerHTML=`<div class="cat-icon">${c[1]}</div><strong>${c[0]}</strong><small>${c[3]}</small>`;b.addEventListener('click',()=>{selectedCategoryIndex=i;document.querySelectorAll('.category').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('selectedTitle').textContent=c[0];document.getElementById('selectedDescription').textContent=c[2];productSearch.value='';renderProducts();});grid.appendChild(b);});
 // منتجات أواني الطبخ - الأسعار بالدينار الجزائري كما زوّدنا بها صاحب المتجر.
 const products=[
- {categoryIndex:0,name:'طقم قدور PADELLA',description:'طقم قدور باللون الأسود مع أغطية زجاجية، متوفر بأحجام مختلفة.',priceLabel:'من 2,000 إلى 3,000 دج',image:'images/products/padella-pots.jpg'},
- {categoryIndex:0,name:'طقم قدور MARMITE',description:'طقم قدور ألمنيوم بمقابض بتصميم خشبي، أحجام 18 و20 و22 و24.',priceLabel:'من 1,400 إلى 1,900 دج',image:'images/products/marmite-pots.jpg'},
- {categoryIndex:0,name:'طاجين PADELLA 36 سم',description:'طاجين مخطط بقطر 36 سم وطلاء غير لاصق.',priceLabel:'3,000 دج',image:'images/products/padella-tajine-36.jpg'},
- {categoryIndex:0,name:'طقم مقالي KIRAM',description:'طقم مقالي بأحجام متعددة وتصميم داخلي مزخرف.',priceLabel:'من 500 إلى 1,200 دج',image:'images/products/kiram-pans.jpg'},
- {categoryIndex:0,name:'مقلاة PADELLA 24 سم',description:'مقلاة PADELLA بقطر 24 سم ومقبض طويل.',priceLabel:'1,600 دج',image:'images/products/padella-frying-pan-24.jpg'}
+ {categoryIndex:0,name:'طقم قدور PADELLA',description:'طقم قدور باللون الأسود مع أغطية زجاجية، متوفر بأحجام مختلفة.',priceLabel:'من 2,000 إلى 3,000 دج',image:'images/product/padella-pots.jpg'},
+ {categoryIndex:0,name:'طقم قدور MARMITE',description:'طقم قدور ألمنيوم بمقابض بتصميم خشبي، أحجام 18 و20 و22 و24.',priceLabel:'من 1,400 إلى 1,900 دج',image:'images/product/marmite-pots.jpg'},
+ {categoryIndex:0,name:'طاجين PADELLA 36 سم',description:'طاجين مخطط بقطر 36 سم وطلاء غير لاصق.',priceLabel:'3,000 دج',image:'images/product/padella-tajine-36.jpg'},
+ {categoryIndex:0,name:'طقم مقالي KIRAM',description:'طقم مقالي بأحجام متعددة وتصميم داخلي مزخرف.',priceLabel:'من 500 إلى 1,200 دج',image:'images/product/kiram-pans.jpg'},
+ {categoryIndex:0,name:'مقلاة PADELLA 24 سم',description:'مقلاة PADELLA بقطر 24 سم ومقبض طويل.',priceLabel:'1,600 دج',image:'images/product/padella-frying-pan-24.jpg'}
 ];
 let selectedCategoryIndex=0;
 const productsGrid=document.getElementById('productsGrid');
